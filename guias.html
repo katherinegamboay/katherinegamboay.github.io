@@ -144,7 +144,8 @@
     .back:hover { color: var(--text); text-decoration: underline; }
 
     /* Cuadrícula con una sola tarjeta: centrada y con el mismo ancho que en portada */
-    .grid--single { grid-template-columns: minmax(0, 330px); justify-content: center; }
+    .grid--single { grid-template-columns: repeat(auto-fit, minmax(0, 330px)); justify-content: center; }
+    @media (min-width: 640px) { .grid--single { grid-template-columns: repeat(auto-fit, minmax(260px, 330px)); } }
     @media (prefers-reduced-motion: reduce) { .card, .btn { transition: none; } .card:hover { transform: none; } }
   </style>
   <!-- Meta Pixel Code -->
@@ -190,6 +191,16 @@
         <h2>Talentos Laborales</h2>
         <p>Descubre tus fortalezas naturales en el trabajo basado en nuestra guía accionable.</p>
         <span class="btn">Descubrir mis talentos →</span>
+      </a>
+
+      <!-- Ya eres vendedor -->
+      <a href="./eresvendedor/" target="_blank" rel="noopener" class="card">
+        <span class="icon" aria-hidden="true">
+          <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8"><path stroke-linecap="round" stroke-linejoin="round" d="M8 10h8M8 14h5M21 12c0 4.4-4 8-9 8-1.4 0-2.8-.3-4-.8L3 20l1.3-3.9C3.5 14.9 3 13.5 3 12c0-4.4 4-8 9-8s9 3.6 9 8z"/></svg>
+        </span>
+        <h2>Ya eres vendedor</h2>
+        <p>Descubre cómo ya vendes en tu trabajo diario y potencia tu forma de influir, basado en nuestra guía accionable.</p>
+        <span class="btn">Descubrir mi lado vendedor →</span>
       </a>
 
     </section>
